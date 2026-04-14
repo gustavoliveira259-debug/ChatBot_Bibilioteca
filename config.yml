@@ -1,0 +1,58 @@
+# ============================================================
+# CONFIG.YML - Pipeline NLU e políticas de diálogo
+# ============================================================
+
+recipe: default.v1
+
+language: pt  # Português
+
+# ----------------------------------------------------------
+# Pipeline NLU: como o texto do usuário é processado
+# ----------------------------------------------------------
+pipeline:
+  # Tokenização via espaços em branco (adequado para pt-BR)
+- name: WhitespaceTokenizer
+
+  # Extrai features de contagem de palavras
+- name: CountVectorsFeaturizer
+
+  # Features baseadas em n-gramas de caracteres (ótimo para
+  # variações de escrita e erros ortográficos)
+- name: CountVectorsFeaturizer
+  analyzer: char_wb
+  min_ngram: 1
+  max_ngram: 4
+
+  # Classificador de intents baseado em DIET
+- name: DIETClassifier
+  epochs: 100
+  constrain_similarities: true
+
+  # Extrator de entidades baseado no modelo DIET
+  # (já incluso no DIETClassifier acima)
+
+  # Fallback quando a confiança está abaixo do threshold
+- name: FallbackClassifier
+  threshold: 0.55
+  ambiguity_threshold: 0.10
+
+# ----------------------------------------------------------
+# Políticas de diálogo: como o bot decide a próxima ação
+# ----------------------------------------------------------
+policies:
+  # Memoriza histórico de conversas do treinamento
+- name: MemoizationPolicy
+  max_history: 5
+
+  # Política baseada em regras (para rules.yml)
+- name: RulePolicy
+  core_fallback_threshold: 0.40
+  core_fallback_action_name: "action_default_fallback"
+  enable_fallback_prediction: true
+
+  # Política principal baseada em Transformers
+- name: TEDPolicy
+  max_history: 8
+  epochs: 100
+  constrain_similarities: true
+assistant_id: 20260413-203252-grizzled-batter

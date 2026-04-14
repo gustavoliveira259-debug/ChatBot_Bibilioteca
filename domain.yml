@@ -1,0 +1,99 @@
+version: "3.1"
+
+# ============================================================
+# DOMAIN - Define entidades, slots, respostas e actions
+# ============================================================
+
+# ----------------------------------------------------------
+# Intents reconhecidas pelo chatbot
+# ----------------------------------------------------------
+intents:
+  - greet
+  - goodbye
+  - buscar_por_titulo
+  - buscar_por_autor
+  - buscar_por_assunto
+
+# ----------------------------------------------------------
+# Entidades extraídas das mensagens do usuário
+# ----------------------------------------------------------
+entities:
+  - titulo
+  - autor
+  - assunto
+
+# ----------------------------------------------------------
+# Slots: armazenam os valores das entidades entre turnos
+# ----------------------------------------------------------
+slots:
+  titulo:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: titulo
+
+  autor:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: autor
+
+  assunto:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: assunto
+
+# ----------------------------------------------------------
+# Responses: respostas padrão do bot
+# ----------------------------------------------------------
+responses:
+
+  utter_greet:
+    - text: |
+        📚 Olá! Bem-vindo à Biblioteca Virtual!
+        Posso te ajudar a buscar livros por:
+        • **Título** — ex: "Buscar o livro Dom Casmurro"
+        • **Autor** — ex: "Livros de Machado de Assis"
+        • **Assunto** — ex: "Livros sobre filosofia"
+        Como posso te ajudar hoje?
+
+  utter_goodbye:
+    - text: "📖 Até logo! Espero ter ajudado na sua busca por livros. Volte sempre!"
+    - text: "👋 Até mais! Boa leitura!"
+    - text: "📚 Até a próxima! Que os livros estejam com você!"
+
+  utter_default:
+    - text: |
+        Desculpe, não entendi sua solicitação. 😅
+        Posso te ajudar a buscar livros por:
+        • **Título** — ex: "Quero o livro 1984"
+        • **Autor** — ex: "Livros do George Orwell"
+        • **Assunto** — ex: "Livros de ficção científica"
+
+  utter_pedir_titulo:
+    - text: "📖 Qual é o título do livro que você está procurando?"
+
+  utter_pedir_autor:
+    - text: "✍️ Qual é o nome do autor que você deseja pesquisar?"
+
+  utter_pedir_assunto:
+    - text: "🔍 Sobre qual assunto ou gênero você quer buscar livros?"
+
+# ----------------------------------------------------------
+# Actions customizadas (executadas pelo actions server)
+# ----------------------------------------------------------
+actions:
+  - action_buscar_por_titulo
+  - action_buscar_por_autor
+  - action_buscar_por_assunto
+
+# ----------------------------------------------------------
+# Configuração de sessão
+# ----------------------------------------------------------
+session_config:
+  session_expiration_time: 60   # minutos
+  carry_over_slots_to_new_session: false

@@ -1,0 +1,135 @@
+version: "3.1"
+
+# ============================================================
+# STORIES - Fluxos de conversa para treinamento do modelo
+# ============================================================
+
+stories:
+
+  # ----------------------------------------------------------
+  # Story 1: Cumprimento simples
+  # ----------------------------------------------------------
+  - story: cumprimento simples
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # ----------------------------------------------------------
+  # Story 2: Encerramento simples
+  # ----------------------------------------------------------
+  - story: encerramento simples
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # ----------------------------------------------------------
+  # Story 3: Busca por título com entidade fornecida
+  # ----------------------------------------------------------
+  - story: busca por titulo com entidade
+    steps:
+      - intent: buscar_por_titulo
+        entities:
+          - titulo: "Dom Casmurro"
+      - action: action_buscar_por_titulo
+
+  # ----------------------------------------------------------
+  # Story 4: Busca por título sem entidade (bot pede o título)
+  # ----------------------------------------------------------
+  - story: busca por titulo sem entidade
+    steps:
+      - intent: buscar_por_titulo
+      - action: utter_pedir_titulo
+      - intent: buscar_por_titulo
+        entities:
+          - titulo: "1984"
+      - action: action_buscar_por_titulo
+
+  # ----------------------------------------------------------
+  # Story 5: Busca por autor com entidade fornecida
+  # ----------------------------------------------------------
+  - story: busca por autor com entidade
+    steps:
+      - intent: buscar_por_autor
+        entities:
+          - autor: "George Orwell"
+      - action: action_buscar_por_autor
+
+  # ----------------------------------------------------------
+  # Story 6: Busca por autor sem entidade (bot pede o autor)
+  # ----------------------------------------------------------
+  - story: busca por autor sem entidade
+    steps:
+      - intent: buscar_por_autor
+      - action: utter_pedir_autor
+      - intent: buscar_por_autor
+        entities:
+          - autor: "Machado de Assis"
+      - action: action_buscar_por_autor
+
+  # ----------------------------------------------------------
+  # Story 7: Busca por assunto com entidade fornecida
+  # ----------------------------------------------------------
+  - story: busca por assunto com entidade
+    steps:
+      - intent: buscar_por_assunto
+        entities:
+          - assunto: "ficção científica"
+      - action: action_buscar_por_assunto
+
+  # ----------------------------------------------------------
+  # Story 8: Busca por assunto sem entidade (bot pede o assunto)
+  # ----------------------------------------------------------
+  - story: busca por assunto sem entidade
+    steps:
+      - intent: buscar_por_assunto
+      - action: utter_pedir_assunto
+      - intent: buscar_por_assunto
+        entities:
+          - assunto: "filosofia"
+      - action: action_buscar_por_assunto
+
+  # ----------------------------------------------------------
+  # Story 9: Fluxo completo - cumprimento, busca e despedida
+  # ----------------------------------------------------------
+  - story: fluxo completo com busca por titulo
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: buscar_por_titulo
+        entities:
+          - titulo: "Harry Potter"
+      - action: action_buscar_por_titulo
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # ----------------------------------------------------------
+  # Story 10: Fluxo completo com busca por autor
+  # ----------------------------------------------------------
+  - story: fluxo completo com busca por autor
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: buscar_por_autor
+        entities:
+          - autor: "J.K. Rowling"
+      - action: action_buscar_por_autor
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # ----------------------------------------------------------
+  # Story 11: Múltiplas buscas em sequência
+  # ----------------------------------------------------------
+  - story: multiplas buscas em sequencia
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: buscar_por_assunto
+        entities:
+          - assunto: "romance"
+      - action: action_buscar_por_assunto
+      - intent: buscar_por_titulo
+        entities:
+          - titulo: "Cem Anos de Solidão"
+      - action: action_buscar_por_titulo
+      - intent: goodbye
+      - action: utter_goodbye

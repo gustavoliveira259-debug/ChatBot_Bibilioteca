@@ -1,0 +1,67 @@
+version: "3.1"
+
+# ============================================================
+# RULES - Regras determinísticas (sempre seguidas, sem ML)
+# ============================================================
+
+rules:
+
+  # ----------------------------------------------------------
+  # Regra 1: Cumprimento sempre aciona utter_greet
+  # ----------------------------------------------------------
+  - rule: responder cumprimento
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # ----------------------------------------------------------
+  # Regra 2: Despedida sempre aciona utter_goodbye
+  # ----------------------------------------------------------
+  - rule: responder despedida
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # ----------------------------------------------------------
+  # Regra 3: Busca por título com entidade presente
+  # ----------------------------------------------------------
+  - rule: buscar livro por titulo
+    condition:
+      - active_loop: null
+    steps:
+      - intent: buscar_por_titulo
+        entities:
+          - titulo
+      - action: action_buscar_por_titulo
+
+  # ----------------------------------------------------------
+  # Regra 4: Busca por autor com entidade presente
+  # ----------------------------------------------------------
+  - rule: buscar livro por autor
+    condition:
+      - active_loop: null
+    steps:
+      - intent: buscar_por_autor
+        entities:
+          - autor
+      - action: action_buscar_por_autor
+
+  # ----------------------------------------------------------
+  # Regra 5: Busca por assunto com entidade presente
+  # ----------------------------------------------------------
+  - rule: buscar livro por assunto
+    condition:
+      - active_loop: null
+    steps:
+      - intent: buscar_por_assunto
+        entities:
+          - assunto
+      - action: action_buscar_por_assunto
+
+  # ----------------------------------------------------------
+  # Regra 6: Fallback - intent não reconhecida
+  # ----------------------------------------------------------
+  - rule: fallback para mensagem padrao
+    steps:
+      - intent: nlu_fallback
+      - action: utter_default

@@ -1,0 +1,9 @@
+# ============================================================
+# ENDPOINTS.YML - URLs dos serviços externos usados pelo Rasa
+# ============================================================
+
+# ----------------------------------------------------------
+# Action Server: onde as custom actions são executadas
+# ----------------------------------------------------------
+action_endpoint:
+  url: "http://localhost:5055/webhook"

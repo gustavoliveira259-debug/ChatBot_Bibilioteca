@@ -1,0 +1,23 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+2NhYAPkUcrw==": "utter_saudacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1XjMiQUAL4M4FQ==": "action_listen",
+    "eJydjksKwzAMRK+iA+QEvkoIQnW1EKR20Kcb47tXkLa7Euhuhnk8Zh1zgXEoP5GqS28Fxhmw0YMLvMsu5tySDWNNRlpWL2AUd6rU54Um3FnxS//t+XEnHeLCVmDNEHvfFviob2GVFI+ueG5zbi+IdF5m": "action_buscar_por_titulo",
+    "eJydjl0KwkAMhK+SA/QEe5VSQlzzEKi7JT++LL27gaovIkrfZsjkm5nHPsHYlO9I1aW3AuMQ2OjGBZ5mFXNumQ1jzYy0tF7AKK5Uqe8/MOHOiu/0ac6XOckQF7YCc4pY+zLBC30Jq6S4dcXj9mfH59/ZuuUBwUOJWA==": "action_listen",
+    "eJydjksKwzAMRK+iA+QEvkoIQnG0ELR20Ccb47vHNG13odDdDPN4zNz6BG1XPpCySy0J2hWw0JMTvMtDzLkMNox1MFJG9QRGsVGm2n9owp0Vv/Tfnps7wyEubAlmCq+6TPAxr2GZFPeq+Jp6X07JbF16": "action_buscar_por_autor",
+    "eJydjkkKwzAMRa+iA+QEvkoIQnG0ELR20JCNyd1rOm1CaMlOHz29r7HtA7RVeUPKLrUkaK8BC905wTvcxJxLZ8NYOyOlR09gFAtlqvsPTbiz4pe+7Dl5pzvEhS3BSOFVpwE+5jksk+JaFZ+rPxsOZ9e6pgf8h4cK": "action_listen",
+    "eJy1j0sOwzAIRK/CAXICXyWKLOqyQErtCEM3lu9e1LTdpJ8oUnczYngDY+sDtEXoGjEplxygrSJmvFCAh5m5KmXPWiXxDGe3GqCinTFh6T8wpkoSX+nDnA/nOIOVqQYYXdhcpgGe6JPVhBKXInGd7ezY7v217stLaFrkfcV91Pt0A3iyrr0=": "action_buscar_por_autor",
+    "eJy1T0kKwzAM/IoekBf4KyEI1dVBkNpBlnox+XtN3faSroHeZphNGus6QF2Uz0jRJKcAtQNMdOIANzJLMU7N64W1eSQ1agEK+ZEi5fVDjZux4sO9u+fFOa1DTLgEGBvwOU8D3KsPXiIpLlmxa19ubHN/nXvzErllfT5xlX5/qMf2bU0X9g/YTQ==": "action_listen",
+    "eJy1UksKAyEMvUoOMCfwKsMgqWYRmKqY2I1490ptu5lOfzC798j7JJC5tglqynSx6JRjMFAHsAHPZOBOVhal0LVFKHcNh07VgGDx6DC2DzFFlbJ9qv/O2VmnZ7AyiYG5g7LGZYJH9KmIw2xTzHbMvuzY+g6te3MSFo35dcVt9PtBw3Zg196/eJJEnj22tlwBrFvzrQ==": "utter_despedida",
+    "eJy1kksKwzAMRK+iA+QEvkoIRrW1EKS2keVuTO5eU/ezaJOmhew0aPRGAo11GaAmoYtFpxyDgdoLG/BMBu5i5qwUmrdkkubh0KQayFg8OozLF0xRJbFP99+clXUag5UpGxhbUeY4DfBAn0p2KDZFsb23M+N97tC4jZOwaJTPEbfW7wf1sQOz1v7FU07k2eO+h3nZt0jTFTfmD+Y=": "action_listen",
+    "eJwtysEJwCAMheFVMoATZBURSSWHQBvFxF7E3SvU2/t5X5wrwGyd30zFpSrC/EdWehjhxC3mrNsO474Nq4sLG0Iks6FeUwDRbRzhGlao51Z7Puda6QNulSja": "action_buscar_por_assunto",
+    "eJydjUEKwCAMBL+SB/gCvyIiVnIItFGS2Iv49wrtsYfS2y47y4QxHYwmeKZcjCp7GHdInA/08JSd1JAX2xVlMchGRqgeQlbtbDU6IF6Medi6liypVUnPOL9ZXo7/jfECbspVEA==": "action_listen",
+    "eJydjksKwzAMRK+iA+QEvkoIQnW1ELRy0Ccb47vH0LS7Uuhuhnk8Zu1jgb4bH0g1pGmB/gqo9OQCV3mIB+tk09kmIzprFHDKO1Vq44cmI9jwQ//t+XJnOiSEvcBK7qnRtgXe7lt6JcO9GV7jGNsJRwJfPg==": "action_buscar_por_assunto",
+    "eJydjk0KwkAMRq+SA/QEc5VSQhyzCGim5MfN0Ls7YHWlVLrLR17el7lvE/TV+IFUQ5oW6K8Ble5cYA838WAdbDrbYERHjAJOeaVKbTvQZAQbfujTnh/vDIeEsBeYyT012jLB231Jr2S4NsN9+WfLl8PzjcsTgSeLdA==": "action_listen",
+    "eJwtysEJwCAMheFVMoATZBURSSWHQBslxl7E3Sttb+/nfXGuALMZ35mKS1WE+Y2sdDHCH6d0Z912dLZtWF1cuCNEGl4tBRDdwhGO0QtZbtXye62VHsqeJxY=": "action_buscar_por_autor",
+    "eJydjUEKgDAMBL+SB/iCfqWUUksOAU1Lknop/btFvXkRb7vsLOP7WKBXwSOmbFTYQb9D5LSjg6dspIY82aYok0E2MkJ14FOzImEB4kmYg7VpThJrkXhN45vhdfvnCicKP1Cm": "action_listen",
+    "eJwtysEJwCAMheFVMoATZBURsZJDwEZJYi/i7hXa2/94X1w7wBpKTy7VuQvC+iJLuQnhH43NSY6dRnoMibMzGUI8MVtPAVgOcYRrWi2aR9f8fXunFxzeKAI=": "action_buscar_por_titulo",
+    "eJydjUEKwCAMBL+SB/gCvyIiVnII2Cgx9iL+vYK99VJ622VnGTemgVEFrxCTUmELY4fA8UQLT8nUFHmxvaEsBllJCZsFt0LPxRsgXohaOHpLUUItEvY2vznev786fwO+6VL0": "action_listen"
+  }
+}

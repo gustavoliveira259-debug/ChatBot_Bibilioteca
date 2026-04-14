@@ -1,0 +1,106 @@
+version: "3.1"
+
+# ============================================================
+# NLU - Exemplos de treinamento para cada intent
+# ============================================================
+
+nlu:
+
+  # ----------------------------------------------------------
+  # Intent: greet - Cumprimentos do usuário
+  # ----------------------------------------------------------
+  - intent: greet
+    examples: |
+      - Olá
+      - Oi
+      - Bom dia
+      - Boa tarde
+      - Boa noite
+      - Olá, tudo bem?
+      - Oi, como vai?
+      - Olá! Preciso de ajuda
+      - Hey
+      - Oi, boa tarde!
+      - Olá, pode me ajudar?
+      - Oi tudo bem?
+
+  # ----------------------------------------------------------
+  # Intent: goodbye - Encerramento da conversa
+  # ----------------------------------------------------------
+  - intent: goodbye
+    examples: |
+      - Tchau
+      - Até logo
+      - Até mais
+      - Obrigado, tchau
+      - Adeus
+      - Encerrando
+      - Obrigado pela ajuda
+      - Até a próxima
+      - Pode encerrar
+      - Obrigado, até mais
+      - Valeu, tchau
+      - Finalizando
+
+  # ----------------------------------------------------------
+  # Intent: buscar_por_titulo - Busca de livro pelo título
+  # ----------------------------------------------------------
+  - intent: buscar_por_titulo
+    examples: |
+      - Quero buscar o livro [Dom Casmurro](titulo)
+      - Procure o livro [Harry Potter](titulo)
+      - Buscar livro [O Senhor dos Anéis](titulo)
+      - Encontre o livro [1984](titulo)
+      - Quero encontrar [Sapiens](titulo)
+      - Pesquisar por título [A Revolução dos Bichos](titulo)
+      - Busque pelo título [Admirável Mundo Novo](titulo)
+      - Procuro o livro chamado [O Pequeno Príncipe](titulo)
+      - Tem o livro [Cem Anos de Solidão](titulo)?
+      - Você tem [Código Limpo](titulo)?
+      - Me mostre livros sobre [O Hobbit](titulo)
+      - Quero o livro [Pai Rico Pai Pobre](titulo)
+      - Achar o livro [A Arte da Guerra](titulo)
+      - Buscar título [Duna](titulo)
+      - Procurar [Neuromancer](titulo)
+
+  # ----------------------------------------------------------
+  # Intent: buscar_por_autor - Busca de livros pelo autor
+  # ----------------------------------------------------------
+  - intent: buscar_por_autor
+    examples: |
+      - Livros do autor [Machado de Assis](autor)
+      - Quero livros de [J.K. Rowling](autor)
+      - Buscar obras de [George Orwell](autor)
+      - Me mostre livros de [Stephen King](autor)
+      - Procure livros do [Tolkien](autor)
+      - Livros escritos por [Clarice Lispector](autor)
+      - Buscar por autor [Isaac Asimov](autor)
+      - Quais livros [Gabriel García Márquez](autor) escreveu?
+      - Pesquisar autor [Fiódor Dostoiévski](autor)
+      - Obras de [Agatha Christie](autor)
+      - Tem livros do [Paulo Coelho](autor)?
+      - Livros da [Conceição Evaristo](autor)
+      - Me indique livros de [Haruki Murakami](autor)
+      - Quero ver obras do [Yuval Noah Harari](autor)
+
+  # ----------------------------------------------------------
+  # Intent: buscar_por_assunto - Busca de livros por assunto/tema
+  # ----------------------------------------------------------
+  - intent: buscar_por_assunto
+    examples: |
+      - Livros sobre [ficção científica](assunto)
+      - Quero livros de [programação](assunto)
+      - Buscar livros de [filosofia](assunto)
+      - Me mostre livros sobre [história](assunto)
+      - Livros de [romance](assunto)
+      - Quero ler sobre [inteligência artificial](assunto)
+      - Buscar por assunto [psicologia](assunto)
+      - Livros sobre [economia](assunto)
+      - Tem algo sobre [autoajuda](assunto)?
+      - Procuro livros de [aventura](assunto)
+      - Livros sobre [política](assunto)
+      - Quero livros do gênero [terror](assunto)
+      - Buscar sobre [astronomia](assunto)
+      - Tem livros de [culinária](assunto)?
+      - Livros sobre [meio ambiente](assunto)
+      - Pesquisar assunto [biografias](assunto)
